@@ -4,3 +4,4 @@ Welcome to the blog posts for the _Smoke and Mirrors_ game! These blog posts are
 
 ## Recent Posts
 
+\<No recent posts.\>
