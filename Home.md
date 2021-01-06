@@ -10,7 +10,7 @@ Welcome to the wiki for _Smoke and Mirrors_! Here, you can find useful tutorial 
 
 ## Summary
 
-_Shards of Eon: Smoke and Mirrors_ is a text-adventure RPG title. When an order of knights destroy his home and people, a dark elf mage named Yurric must venture into an unknown land and uncover his master's past to find the answers he seeks. In the heart of the continent Pan Alga, where a strange energy has led to the discovery of magic and advancement of civilization, explore a land filled with rich climates and cultures, craft new spells, and fight against powerful forces to expose an age-old secret hidden in the land’s ancient history. With a user experience similar to _A Dark Room_ (2013, Doublespeak Games) and a power mechanic similar to that of _Middle Earth: Shadow of Mordor_ (2014, Monolith Productions), this game encourages players to seize opportunities before adversaries.
+_Shards of Eon: Smoke and Mirrors_ is a text-adventure RPG title. When an order of knights destroy his home and people, a dark elf mage named Yurric must venture into an unknown land and uncover his master's past to find the answers he seeks. In the heart of the continent Pan Alga, where a strange energy has led to the discovery of magic and advancement of civilization, explore a land filled with rich climates and cultures, craft new spells, and fight against powerful forces to expose an age-old secret hidden in the land’s ancient history. With a user experience similar to _A Dark Room_ (2013, Doublespeak Games) and a power mechanic similar to that of _Middle Earth: Shadow of Mordor_ (2014, Monolith Productions), this game encourages players to seize opportunities before adversaries become stronger.
 
 ## Project Overview
 
