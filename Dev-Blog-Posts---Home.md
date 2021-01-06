@@ -1,0 +1,6 @@
+# Development Blog Posts
+
+Welcome to the blog posts for the _Smoke and Mirrors_ game! These blog posts are created to share insights with viewers while the game is in development, take new and veteran coders through the process of how each part of the game is created, and provide consistent progress updates regarding the game. The latest posts will be added to the top of the list below for easy navigation.
+
+## Recent Posts
+
