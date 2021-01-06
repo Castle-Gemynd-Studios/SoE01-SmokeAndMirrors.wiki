@@ -1,10 +1,9 @@
 # _Smoke and Mirrors_ - Welcome
 
-Welcome to the wiki for _Smoke and Mirrors_! Here, you can find useful tutorial guides for playing the game, instructions for installing the app, weekly blog posts from the developer, and updates on the progress of the game.
+Welcome to the wiki for _Smoke and Mirrors_! Here, you can find useful tutorial guides for playing the game, weekly blog posts from the developer, and updates on the progress of the game.
 
 ## Navigation
 
-* **Installation and Setup**
 * **Tutorials**
 * **Dev Blog Posts**
 * **Sprint Reviews**
