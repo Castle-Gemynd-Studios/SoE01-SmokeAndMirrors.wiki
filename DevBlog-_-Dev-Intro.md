@@ -2,6 +2,12 @@
 _Posted: 07 Jan 2021, 6:58 PM_  
 _By: Gabriel Hanna_
 
+[Back to DevBlog](https://github.com/Castle-Gemynd-Studios/SoE01-SmokeAndMirrors/wiki/DevBlog-_-Home)
+
+[Back to Home](https://github.com/Castle-Gemynd-Studios/SoE01-SmokeAndMirrors/wiki/Home)
+
+***
+
 Welcome to the first DevBlog entry for the _Smoke and Mirrors_ project! This section of the wiki is dedicated to helping those who are interested in coding 1) learn more about software development and 2) build a working app from start to finish.
 
 Before I dive into any code, I'm going to discuss some methodologies that are going to be used when developing _Smoke and Mirrors_. The subjects discussed in this post will help provide a better background for other pages in the wiki. Though, I will briefly summarize the high-level concepts and leave some sources for additional reading at the bottom of the page.
@@ -53,10 +59,6 @@ All of these tools--Agile as a method, Scrum as a framework, and Kanban Boards a
 
 With all of that, enough theory. Let's get to coding!
 
-[Back to DevBlog](https://github.com/Castle-Gemynd-Studios/SoE01-SmokeAndMirrors/wiki/DevBlog-_-Home)
-
-[Back to Home](https://github.com/Castle-Gemynd-Studios/SoE01-SmokeAndMirrors/wiki/Home)
-
 ## Sources
 
 1. [Agile 101](https://www.agilealliance.org/agile101/)
@@ -64,3 +66,9 @@ With all of that, enough theory. Let's get to coding!
 3. [Scrum - Overview](https://www.atlassian.com/agile/scrum)
 4. [Scrum - Sprints](https://www.atlassian.com/agile/scrum/sprints)
 5. [Kanban - Overview](https://www.atlassian.com/agile/kanban/boards)
+
+***
+
+[Back to DevBlog](https://github.com/Castle-Gemynd-Studios/SoE01-SmokeAndMirrors/wiki/DevBlog-_-Home)
+
+[Back to Home](https://github.com/Castle-Gemynd-Studios/SoE01-SmokeAndMirrors/wiki/Home)
