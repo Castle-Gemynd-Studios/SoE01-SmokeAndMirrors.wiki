@@ -53,6 +53,10 @@ All of these tools--Agile as a method, Scrum as a framework, and Kanban Boards a
 
 With all of that, enough theory. Let's get to coding!
 
+[Back to DevBlog](https://github.com/Castle-Gemynd-Studios/SoE01-SmokeAndMirrors/wiki/DevBlog-_-Home)
+
+[Back to Home](https://github.com/Castle-Gemynd-Studios/SoE01-SmokeAndMirrors/wiki/Home)
+
 ## Sources
 
 1. [Agile 101](https://www.agilealliance.org/agile101/)
