@@ -6,4 +6,4 @@
 
 # Recent Posts
 
-* [Development Intro](https://github.com/Castle-Gemynd-Studios/SoE01-SmokeAndMirrors/wiki/DevBlog-_-Dev-Intro)
+* [Intro](https://github.com/Castle-Gemynd-Studios/SoE01-SmokeAndMirrors/wiki/DevBlog-_-Dev-Intro)
