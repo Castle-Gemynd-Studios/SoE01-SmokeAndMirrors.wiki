@@ -5,8 +5,9 @@ Welcome to the wiki for _Smoke and Mirrors_! Here, you can find useful tutorial 
 ## Navigation
 
 * **Tutorials**
-* **Dev Blog Posts**
+* **[Dev. Blog Posts](https://github.com/Castle-Gemynd-Studios/SoE01-SmokeAndMirrors/wiki/DevBlog-_-Home)**
 * **Sprint Reviews**
+* **[Project Info](https://github.com/Castle-Gemynd-Studios/SoE01-SmokeAndMirrors/wiki/Project)**
 
 ## Summary
 
