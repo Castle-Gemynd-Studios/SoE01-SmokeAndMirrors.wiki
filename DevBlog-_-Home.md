@@ -13,8 +13,8 @@ Welcome to the blog posts for the _Smoke and Mirrors_ game! These blog posts are
 
 ## Methodology
 
-* [Intro (01/07/2021)](https://github.com/Castle-Gemynd-Studios/SoE01-SmokeAndMirrors/wiki/DevBlog-_-Dev-Intro)
-* [Agile in Action (01/09/2021)](https://github.com/Castle-Gemynd-Studios/SoE01-SmokeAndMirrors/wiki/DevBlog_001-Agile-in-Action)
+* [Intro](https://github.com/Castle-Gemynd-Studios/SoE01-SmokeAndMirrors/wiki/DevBlog-_-Dev-Intro)
+* [Agile in Action](https://github.com/Castle-Gemynd-Studios/SoE01-SmokeAndMirrors/wiki/DevBlog_001-Agile-in-Action)
 
 ***
 
