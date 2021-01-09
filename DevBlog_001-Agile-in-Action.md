@@ -53,8 +53,10 @@ These cards will be placed in a "Project Backlog" column on a Kanban board.
 
 Each sprint will have its own tasks to manage. One way to organize the workload is to use several Kanban boards when working on the project, one for documentation and one for each sprint. When one sprint is complete, the cards from the backlog can be moved to the next sprint board.
 
+***
+
+[Next: Selecting Frameworks](https://github.com/Castle-Gemynd-Studios/SoE01-SmokeAndMirrors/wiki/DevBlog_002-Selecting-Frameworks)  
 [Back: Intro](https://github.com/Castle-Gemynd-Studios/SoE01-SmokeAndMirrors/wiki/DevBlog-_-Dev-Intro)
-[Next: Selecting Frameworks](https://github.com/Castle-Gemynd-Studios/SoE01-SmokeAndMirrors/wiki/DevBlog_002-Selecting-Frameworks)
 
 ***
 
