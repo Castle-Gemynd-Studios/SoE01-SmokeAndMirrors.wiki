@@ -8,11 +8,11 @@ Welcome to the blog posts for the _Smoke and Mirrors_ game! These blog posts are
 
 ## Recent Posts
 
-* [Development Intro (01/07/2021)](https://github.com/Castle-Gemynd-Studios/SoE01-SmokeAndMirrors/wiki/DevBlog-_-Dev-Intro)
+* [Intro (01/07/2021)](https://github.com/Castle-Gemynd-Studios/SoE01-SmokeAndMirrors/wiki/DevBlog-_-Dev-Intro)
 
 ## Methodology
 
-* [Development Intro (01/07/2021)](https://github.com/Castle-Gemynd-Studios/SoE01-SmokeAndMirrors/wiki/DevBlog-_-Dev-Intro)
+* [Intro (01/07/2021)](https://github.com/Castle-Gemynd-Studios/SoE01-SmokeAndMirrors/wiki/DevBlog-_-Dev-Intro)
 
 ***
 
